@@ -156,7 +156,7 @@ $role_user = $_SESSION['role'] ?? 'Admin'; // Opsi: Admin, Petugas, Manajer
                 <div class="fw-semibold small text-dark"><?= htmlspecialchars($nama_user); ?></div>
                 <span class="badge bg-primary-subtle text-primary border border-primary-subtle"><?= htmlspecialchars($role_user); ?></span>
             </div>
-            <a href="login.php" class="btn btn-outline-danger btn-sm" title="Keluar">
+            <a href="../controllers/AuthController.php?logout=1" class="btn btn-outline-danger btn-sm" title="Keluar">
                 <i class="bi bi-box-arrow-right"></i> Logout
             </a>
         </div>

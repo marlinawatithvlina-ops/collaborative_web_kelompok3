@@ -80,12 +80,12 @@ unset($_SESSION['error']);
             <?php endif; ?>
 
             <!-- Arahkan action ke controller/proses login Anda -->
-            <form action="../process/login_process.php" method="POST">
+            <form action="../controllers/AuthController.php" method="POST">
                 <div class="mb-3">
-                    <label for="username" class="form-label small fw-semibold text-secondary">Username / Email</label>
+                    <label for="email" class="form-label small fw-semibold text-secondary">Email</label>
                     <div class="input-group">
                         <span class="input-group-text bg-light border-end-0"><i class="bi bi-person text-muted"></i></span>
-                        <input type="text" class="form-control border-start-0 ps-0" id="username" name="username" placeholder="Masukkan username" required>
+                        <input type="email" class="form-control border-start-0 ps-0" id="email" name="email" placeholder="Masukkan email" required>
                     </div>
                 </div>
 
@@ -101,14 +101,14 @@ unset($_SESSION['error']);
 
                 <div class="d-grid">
                     <button type="submit" class="btn btn-primary btn-primary-custom">
-                        Masuk <i class="bi bi-arrow-right ms-1"></i>
+                        Masuk 
+                    
                     </button>
                 </div>
             </form>
         </div>
 
         <div class="card-footer bg-light border-0 text-center py-3">
-            <span class="text-muted small">Akses Peran: <strong>Admin</strong> • <strong>Petugas</strong> • <strong>Manajer</strong></span>
         </div>
     </div>
 </div>
