@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = ""; // kosongkan jika XAMPP default
-$db   = "db-collab_kelompok3";
+$db   = "db_collab_kelompok3";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 
